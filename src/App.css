@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body {
+  font-family: 'Baloo 2', cursive;
+}
+html {
+  scroll-behavior: smooth;
+}
